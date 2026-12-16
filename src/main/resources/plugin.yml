@@ -1,0 +1,16 @@
+name: SpearSwapFolia
+version: 1.0.0
+main: lk.spearswap.SpearSwapFolia
+api-version: '1.21'
+folia-supported: true
+description: One free no-cooldown spear jab per hotbar swipe (Lunge ready), Folia safe.
+commands:
+  spearswap:
+    description: Toggle SpearSwapFolia or reload its config
+    usage: /spearswap <toggle|reload>
+    aliases: [ssf]
+    permission: spearswap.use
+permissions:
+  spearswap.use:
+    description: Use /spearswap
+    default: op

@@ -1,0 +1,12 @@
+enabled: true
+# How long the free jab stays available after a swipe (20 ticks = 1 second)
+zero-cooldown-ticks: 40
+# Temporary attack speed bonus. Must be large. Do not set to 0.
+attack-speed-boost: 1000
+# Also trigger with the offhand swap key (F)
+hand-swap-triggers: false
+# Only count spears that have the Lunge enchantment
+lunge-only: false
+# Ticks to wait after the arm swing before removing the boost
+# (removing it instantly could cancel the jab). Raise to 3 or 4 if Lunge fails.
+disarm-delay-ticks: 2
